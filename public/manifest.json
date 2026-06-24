@@ -1,0 +1,58 @@
+{
+  "name": "Vitalis — Saude Global",
+  "short_name": "Vitalis",
+  "description": "Monitore virus no mundo em tempo real com um globo 3D interativo e cuide do seu bem-estar diario.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#04060a",
+  "theme_color": "#04060a",
+  "categories": ["health", "medical", "lifestyle", "education"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Virus no mundo",
+      "short_name": "Virus",
+      "description": "Ver painel epidemiologico",
+      "url": "/#virus",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Respirar agora",
+      "short_name": "Respirar",
+      "description": "Iniciar exercicio de respiracao",
+      "url": "/#mind",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Ferramentas diarias",
+      "short_name": "Ferramentas",
+      "description": "Agua, sono, humor, check-in",
+      "url": "/#tools",
+      "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
